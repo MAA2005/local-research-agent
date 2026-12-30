@@ -1,0 +1,14 @@
+id,type,mode,question,answer,auto_correct,manual_correct
+web-1,web,plain,"Who created the Python programming language, and in what year was its first public release (0.9.0)?","Guido van Rossum created Python, and its first public release (version 0.9.0) occurred in **February 1991**.",True,
+web-2,web,plain,"In what year was the paper 'Attention Is All You Need' published, and at which company did most of its authors work?","The paper ""Attention Is All You Need"" was published in **2017** (specifically at NeurIPS). Most of its authors worked at **Google**.",True,
+web-3,web,plain,What is the default port that the Ollama server listens on?,The default port for the Ollama server is **11434**.,True,
+web-4,web,plain,What is the default port that Streamlit apps run on?,Streamlit apps run on **port 8501** by default.,True,
+web-5,web,plain,Who is the first author of the paper 'Attention Is All You Need'?,"The first author of the paper ""Attention Is All You Need"" is **Ashish Vaswani**.",True,
+web-6,web,plain,Who is the first author of the paper 'Deep Residual Learning for Image Recognition' (ResNet)?,"The first author of the paper ""Deep Residual Learning for Image Recognition"" is **Kaiming He**.",True,
+web-7,web,plain,Which organization maintains the MPI (Message Passing Interface) standard?,"The Message Passing Interface (MPI) standard is maintained by **MPI Forum**.
+
+This is an international consortium of organizations that develops and promotes the MPI standard for parallel computing. While individual members include companies like Intel, Cray, and NVIDIA, the standard itself is owned and managed collectively by the forum rather than a single commercial entity.",True,
+web-8,web,plain,"Which country won the 2026 FIFA World Cup, and which player scored the winning goal in the final?","The 2026 FIFA World Cup has not happened yet; it is scheduled to take place in the summer of 2026. Therefore, no country has won the tournament, and no winning goal in a final match has been scored. The event will be hosted jointly by the United States, Canada, and Mexico.",False,
+web-9,web,plain,"Which team won Super Bowl LX in February 2026, and who was named Super Bowl MVP?","I cannot answer this question because **Super Bowl LX (60) has not taken place yet**.
+
+The event is scheduled for **February 2026**, which is in the future. Therefore, no team has won it, and no MVP has been named. The outcome will depend on the results of the NFL playoffs leading up to that date.",False,

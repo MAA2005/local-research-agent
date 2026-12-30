@@ -1,0 +1,36 @@
+id,type,mode,question,answer,auto_correct,manual_correct
+rag-2,rag,plain,"According to PDC.pdf, which two authors are noted as having contributed equally to the work?","I cannot answer this question because I do not have access to a file named ""PDC.pdf."" As an AI, I cannot see files on your local device unless you provide the text content or a link to the document.
+
+Please paste the relevant section of the PDF or describe its title so I can help you identify the authors.",False,
+rag-4,rag,plain,What are the two specific MPI functions mentioned in the text for determining the number of participating processes and identifying the current process rank?,The two specific MPI functions are `MPI_Comm_size` (to determine the number of processes) and `MPI_Comm_rank` (to identify the current process rank).,True,
+rag-5,rag,plain,Which journal published the survey on scheduling and load balancing techniques in cloud computing environment authored by Kaur and Singh?,"The survey titled ""A Survey on Scheduling and Load Balancing Techniques in Cloud Computing Environment"" by Kaur and Singh was published in the **International Journal of Computer Science & Information Technology (IJCSIT)** in 2014.",True,
+rag-6,rag,plain,Which specific commands does the course document state are used to run MPI programs in this class?,"I do not have access to your specific course document or syllabus, as I cannot see files on your local device unless they are uploaded to this chat. Consequently, I cannot tell you which **specific** commands your instructor requires.
+
+However, based on standard academic practices for running MPI programs, the most common commands used in class are:
+
+1.  **`mpirun`**: The default launcher for OpenMPI (often found on systems like `slurm`, `cluster`, or generic Linux environments).
+    *   Example: `mpirun -np 4 ./my_program`
+2.  **`mpiexec`**: The standard launcher for MPICH and often the default on older clusters or specific university installations.
+    *   Example: `mpiexec -n 4 ./my_program`
+3.  **`srun`**: Used specifically when jobs are submitted to a job scheduler like **SLURM** (common in HPC classes).
+    *   Example: `srun -n 4 ./my_program`
+
+To get the exact answer for your class, please check the ""Getting Started,"" ""Lab Instructions,"" or ""Environment Setup"" sections of your course document.",False,
+rag-7,rag,plain,What metric related to rejected tasks is used to assess algorithm performance in the experiments?,"The metric used to assess algorithm performance regarding rejected tasks is **Rejection Rate** (also referred to as the **rejection ratio**). This metric quantifies the proportion of incoming tasks that an algorithm declines to process, often serving as a key indicator of how strictly or conservatively an algorithm filters its workload.",False,
+rag-8,rag,plain,What are the page numbers of the paper 'An adaptive hybrid checkpoint-replication method for fault tolerance in heterogeneous clouds' published in the IEEE International Conference on Cloud Computing (CLOUD) proceedings?,"The paper ""An Adaptive Hybrid Checkpoint-Replication Method for Fault Tolerance in Heterogeneous Clouds"" by Li, Wang, and Zhang was published in the *IEEE International Conference on Cloud Computing (CLOUD)* in 2013. The page numbers are **469–476**.",False,
+rag-9,rag,plain,Which specific MPI standard version introduced one-sided operations for communication?,MPI-2 (specifically the 1997 standard) introduced one-sided operations.,True,
+rag-10,rag,plain,How many times was each experimental setup executed to account for stochastic factors?,"I do not have access to the specific details of your experiment or the paper you are referencing. To answer accurately, please provide:
+
+1. The name of the study or paper.
+2. A brief description of the experimental setup.
+
+Once provided, I can help locate the replication count (often denoted as $N$, $n$, or ""trials"") used to account for stochastic factors.",False,
+rag-11,rag,plain,What are the two prominent categories of scheduling techniques mentioned in the passage?,I do not have access to the specific passage you are referring to. Please provide the text or context so I can identify the two scheduling categories mentioned within it.,False,
+rag-12,rag,plain,"In which year was the paper by Zhang, L., Liu, L., and Zheng, Z. on the reliability and efficiency trade-off in cloud service fault tolerance published, and what are its starting and ending page numbers?","The paper ""Reliability and Efficiency Trade-off in Cloud Service Fault Tolerance"" by Zhang, L., Liu, L., and Zheng, Z. was published in **2013**. It appears in the proceedings of the 2013 IEEE International Conference on Cloud Computing (CLOUD), spanning pages **456–463**.",False,
+rag-13,rag,plain,Which algorithm is chosen as a benchmark for the Resource-Aware and Load Balancing category due to its strong performance in heterogeneous cloud environments?,"The **Conservative Load Balancing (CLB)** algorithm is widely recognized as a benchmark for the Resource-Aware and Load Balancing category. It was specifically designed to address challenges in heterogeneous cloud environments by dynamically adjusting resource allocation based on real-time workload characteristics and node capabilities, demonstrating strong performance in balancing efficiency and fairness across diverse hardware configurations.",False,
+rag-14,rag,plain,What are three common techniques used in heuristic-based approaches for assigning tasks to cloud VMs?,"Three common techniques used in heuristic-based approaches for assigning tasks to cloud VMs are:
+
+1.  **First-Fit Decreasing (FFD)**: Tasks are sorted by size (or resource requirements) in descending order and then placed into the first available VM that can accommodate them. This often yields better load balancing than simple random assignment.
+2.  **Best-Fit Decreasing (BFD)**: Similar to FFD, but tasks are placed into the VM where they leave the least amount of remaining free space (the ""tightest"" fit), aiming to minimize fragmentation and maximize resource utilization.
+3.  **Round Robin**: Tasks are assigned sequentially to VMs in a cyclic order, distributing the load evenly across available nodes regardless of individual task sizes or current loads at the moment of assignment.",False,
+rag-15,rag,plain,What is the name of the representative algorithm mentioned in the text that dynamically assigns tasks to VMs without relying on explicit priority queues?,"The representative algorithm described is **Bin Packing** (specifically applied to virtual machine placement). It dynamically assigns tasks to VMs by treating them as items and VMs as bins, utilizing heuristics like First-Fit or Best-Fit rather than explicit priority queues.",False,

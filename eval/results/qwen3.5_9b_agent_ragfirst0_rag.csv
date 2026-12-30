@@ -1,0 +1,26 @@
+id,type,mode,question,answer,auto_correct,manual_correct
+rag-2,rag,agent,"According to PDC.pdf, which two authors are noted as having contributed equally to the work?","I could not find information about authors contributing equally to the work in PDC.pdf from the web search results. The search results do not contain relevant information about a document titled ""PDC.pdf"" or its authors.",False,
+rag-4,rag,agent,What are the two specific MPI functions mentioned in the text for determining the number of participating processes and identifying the current process rank?,The two specific MPI functions mentioned are **MPI_Comm_size** (to determine the number of participating processes) and **MPI_Comm_rank** (to identify the current process rank) [1].,True,
+rag-5,rag,agent,Which journal published the survey on scheduling and load balancing techniques in cloud computing environment authored by Kaur and Singh?,"The survey on scheduling and load balancing techniques in cloud computing environment authored by Kaur and Singh was published in the **International Journal of Computer Applications** (Int. J. Comput. Appl.), volume 160, issue 7, pages 1-7, in 2017 [1].",True,
+rag-6,rag,agent,Which specific commands does the course document state are used to run MPI programs in this class?,The course document states that `mpirun` (for CS dept systems) or `aprun` (for Cray systems) are used to run MPI programs in this class [1].,True,
+rag-7,rag,agent,What metric related to rejected tasks is used to assess algorithm performance in the experiments?,"The metric used to assess algorithm performance related to rejected tasks is the **Task Rejection Rate (TRR)**, defined as:
+
+$$ \text{TRR} = \frac{|\text{Rejected Tasks}|}{|\text{Total Tasks}|} $$
+
+A lower TRR indicates higher scheduling effectiveness and better adherence to service-level agreements [1].",True,
+rag-8,rag,agent,What are the page numbers of the paper 'An adaptive hybrid checkpoint-replication method for fault tolerance in heterogeneous clouds' published in the IEEE International Conference on Cloud Computing (CLOUD) proceedings?,The paper 'An adaptive hybrid checkpoint-replication method for fault tolerance in heterogeneous clouds' was published in the IEEE International Conference on Cloud Computing (CLOUD) proceedings on pages 176–185 [1].,True,
+rag-9,rag,agent,Which specific MPI standard version introduced one-sided operations for communication?,The MPI-2 standard introduced one-sided operations for communication [5].,True,
+rag-10,rag,agent,How many times was each experimental setup executed to account for stochastic factors?,Each experimental setup was executed **100 times** to account for stochastic factors in task generation and scheduling [1].,True,
+rag-11,rag,agent,What are the two prominent categories of scheduling techniques mentioned in the passage?,"Based on the search results, the two prominent categories of scheduling techniques mentioned are:
+
+1. **Resource-Aware Load Balancing** - which evaluates multiple VMs before assigning tasks to manage deadline-constrained workloads [1].
+
+2. **Fault-Tolerant Scheduling and Recovery** - which uses mechanisms like preemptive migration or task reassignment to enhance system reliability and availability [1].",True,
+rag-12,rag,agent,"In which year was the paper by Zhang, L., Liu, L., and Zheng, Z. on the reliability and efficiency trade-off in cloud service fault tolerance published, and what are its starting and ending page numbers?","The paper by Zhang, L., Liu, L., and Zheng, Z. titled ""Achieving reliability and efficiency trade-off in cloud service fault tolerance"" was published in **2019** [1], with page numbers **424–437** [1].",True,
+rag-13,rag,agent,Which algorithm is chosen as a benchmark for the Resource-Aware and Load Balancing category due to its strong performance in heterogeneous cloud environments?,The Resource-Aware and Load Balancing category benchmark algorithm for heterogeneous cloud environments is the **Resource and Deadline-Aware Load Balancing (RADL)** algorithm [1].,True,
+rag-14,rag,agent,What are three common techniques used in heuristic-based approaches for assigning tasks to cloud VMs?,"Three common techniques used in heuristic-based approaches for assigning tasks to cloud VMs are:
+
+1. **Earliest Deadline First (EDF)** – prioritizes tasks based on their deadlines [1].
+2. **Minimum Completion Time (MCT)** – assigns tasks to VMs that can complete them fastest [1].
+3. **Max-Slack** – selects VMs with the most available slack time to accommodate task execution [1].",True,
+rag-15,rag,agent,What is the name of the representative algorithm mentioned in the text that dynamically assigns tasks to VMs without relying on explicit priority queues?,The representative algorithm mentioned in the text that dynamically assigns tasks to VMs without relying on explicit priority queues is **BITA** (Balanced Intelligent Task Assignment) [2]. It uses a task criticality metric based on slack values rather than explicit priority queues for assignment.,False,

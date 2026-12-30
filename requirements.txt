@@ -1,0 +1,11 @@
+ollama>=0.5.1
+ddgs
+httpx
+trafilatura
+chromadb
+numpy
+scikit-learn
+matplotlib
+pypdf
+streamlit
+jsonschema
