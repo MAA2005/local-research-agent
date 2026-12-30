@@ -51,3 +51,63 @@ In the app, the sidebar "Retrieval" switch changes the mode live, and the tool t
 `rag.py`/`ingest.py` index | `app.py` UI | `eval/` | `tests/`
 
 Notes: each question is independent (no chat memory).
+
+## Quick Mode
+
+Run these commands from the repository root.
+
+Activate the Python environment:
+
+    source .venv/bin/activate
+
+Place authorized text-based PDFs inside the docs directory:
+
+    mkdir -p docs
+
+Rebuild the document index:
+
+    python ingest.py
+
+Run the offline unit tests:
+
+    python tests/test_agent.py
+
+Run a short evaluation:
+
+    python eval/run_eval.py --limit 3
+
+Launch the application:
+
+    streamlit run app.py --server.address 127.0.0.1 --server.port 8501
+
+Open http://localhost:8501 in your browser.
+
+## Dataset
+
+The evaluation contains 22 questions:
+- 13 private-document questions
+- 9 web-based questions
+
+The original document collection contains 125 indexed chunks.
+Source PDFs are excluded from the repository for privacy.
+
+## Repository Structure
+
+- src/: Source code snapshot for academic submission.
+- notebooks/: Experiment reproduction notebook.
+- models/: Commands for obtaining pretrained models.
+- eval/: Evaluation scripts, questions and results.
+- tests/: Offline unit tests.
+
+Run the root-level Python files as shown above.
+
+## Project Information
+
+Student: Muhammad Anas Afridi
+Roll Number: 89
+Program: BS Artificial Intelligence
+Semester: 5th
+Course: Machine Learning
+Supervisor: Mam Faiza Bibi
+Institute: IMSciences, Peshawar
+
